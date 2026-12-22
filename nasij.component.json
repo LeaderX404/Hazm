@@ -1,0 +1,19 @@
+{
+  "schema": "nasij.declaration.v1",
+  "id": "hazm",
+  "kind": "tool",
+  "status": "preview",
+  "provides": [
+    "module-lock",
+    "module-install"
+  ],
+  "requires": [
+    {
+      "capability": "compiler-linux-i386",
+      "provider": "burhan",
+      "relation": "build",
+      "revision": ""
+    }
+  ],
+  "proof_path": "README.md"
+}
